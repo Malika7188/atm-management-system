@@ -6,3 +6,4 @@
 User *load_users(int *n) { /* read users.txt */ }
 void save_users(User *u, int n) { /* write users.txt */ }
 int uid_from_name(User *u, int n, const char *name) { /* find unique */ }
+User* register_user(User *users, int *n);
