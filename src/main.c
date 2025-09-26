@@ -9,4 +9,6 @@ int main() {
     Account *accs = load_accounts(&acc_n);
 
     while (1) {
+        printf("\n1) Register\n2) Login\n3) Exit\nChoice: ");
+        int c; scanf("%d", &c);
        
