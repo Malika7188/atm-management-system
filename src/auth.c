@@ -35,4 +35,7 @@ int login_user(User *users, int n) {
     if (idx == -1) { printf("No such user.\n"); return -1; }
     printf("Password: "); scanf("%49s", pass);
     if (strcmp(users[idx].password, pass) != 0) {
-    
+        printf("Wrong password.\n"); return -1;
+    }
+    return users[idx].id;
+}
