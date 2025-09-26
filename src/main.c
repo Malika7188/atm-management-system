@@ -19,4 +19,14 @@ int main() {
                 while (1) {
                     printf("\n-- Menu --\n1) List accounts\n2) Create\n3) View\n4) Update\n5) Transact\n6) Delete\n7) Transfer\n8) Logout\nChoice: ");
                     scanf("%d", &c);
-                   
+                    switch (c) {
+                        case 1: list_accounts(uid); break;
+                        case 2: create_account(uid, users[uid].name, &acc_n, &accs); break;
+                        case 3: view_account(uid, acc_n, accs); break;
+                        case 4: update_account(uid, acc_n, accs); break;
+                        case 5: transact(uid, acc_n, accs); break;
+                        case 6: delete_account(uid, &acc_n, &accs); break;
+                        case 7: transfer_account(uid, &acc_n, &accs, users, ucount); break;
+                        case 8: goto logout;
+                        default: printf("Invalid.\n");
+                  
