@@ -12,4 +12,6 @@ int main() {
         printf("\n1) Register\n2) Login\n3) Exit\nChoice: ");
         int c; scanf("%d", &c);
         if (c == 1) { users = register_user(users, &ucount); }
-       
+        else if (c == 2) {
+            int uid = login_user(users, ucount);
+          
