@@ -13,4 +13,6 @@ typedef struct {
 
 typedef struct {
     int id;
+    int user_id;
+    char username[50];
    
