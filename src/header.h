@@ -6,4 +6,5 @@
 #define MAX_LINE 256
 
 typedef struct {
-   
+    int id;
+    
