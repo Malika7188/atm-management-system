@@ -10,3 +10,4 @@ void list_accounts(int uid);
 void create_account(int uid, const char *uname, int *acc_n, Account **accs);
 void update_account(int uid, int acc_n, Account *accs);
 void view_account(int uid, int acc_n, Account *accs);
+void transact(int uid, int acc_n, Account *accs);
