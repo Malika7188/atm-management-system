@@ -22,4 +22,6 @@ User *register_user(User *users, int *n) {
     users[*n].id = *n;
     strcpy(users[*n].name, name);
     strcpy(users[*n].password, pass);
-    
+    (*n)++;
+    save_users(users, *n);
+   
