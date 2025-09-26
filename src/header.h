@@ -15,4 +15,7 @@ typedef struct {
     int id;
     int user_id;
     char username[50];
-   
+    int account_id;
+    char date[20];
+    char country[50];
+ 
