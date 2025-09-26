@@ -22,3 +22,11 @@ typedef struct {
     double balance;
     char type[20];
 } Account;
+
+User *load_users(int *n);
+Account *load_accounts(int *n);
+void save_users(User *u, int n);
+void save_accounts(Account *a, int n);
+int uid_from_name(User *u, int n, const char *name);
+
+#endif
