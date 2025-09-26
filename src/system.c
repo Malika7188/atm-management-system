@@ -5,3 +5,5 @@
 
 Account *load_accounts(int *n) { /* read records.txt */ }
 void save_accounts(Account *a, int n) { /* write records.txt */ }
+
+void list_accounts(int uid);
