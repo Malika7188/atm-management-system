@@ -18,4 +18,7 @@ typedef struct {
     int account_id;
     char date[20];
     char country[50];
- 
+    char phone[20];
+    double balance;
+    char type[20];
+} Account;
