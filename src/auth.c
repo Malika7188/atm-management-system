@@ -20,4 +20,6 @@ User *register_user(User *users, int *n) {
     printf("Password: "); scanf("%49s", pass);
     users = realloc(users, (*n + 1) * sizeof(User));
     users[*n].id = *n;
-   
+    strcpy(users[*n].name, name);
+    strcpy(users[*n].password, pass);
+    
