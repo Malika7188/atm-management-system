@@ -18,4 +18,6 @@ User *register_user(User *users, int *n) {
         printf("Name already exists.\n"); return users;
     }
     printf("Password: "); scanf("%49s", pass);
+    users = realloc(users, (*n + 1) * sizeof(User));
+    users[*n].id = *n;
    
