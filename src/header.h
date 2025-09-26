@@ -2,3 +2,4 @@
 #define HEADER_H
 
 #define USERS_FILE "../data/users.txt"
+#define RECORDS_FILE "../data/records.txt"
