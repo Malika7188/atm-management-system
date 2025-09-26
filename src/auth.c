@@ -14,4 +14,7 @@ int login_user(User *users, int n);
 User *register_user(User *users, int *n) {
     char name[50], pass[50];
     printf("New username: "); scanf("%49s", name);
+    if (uid_from_name(users, *n, name) != -1) {
+        printf("Name already exists.\n"); return users;
+    }
    
