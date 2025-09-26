@@ -24,4 +24,5 @@ User *register_user(User *users, int *n) {
     strcpy(users[*n].password, pass);
     (*n)++;
     save_users(users, *n);
+    printf("Registration successful. Your user ID is %d\n", *n - 1);
    
