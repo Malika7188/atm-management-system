@@ -4,3 +4,4 @@
 #include "header.h"
 
 User *load_users(int *n) { /* read users.txt */ }
+void save_users(User *u, int n) { /* write users.txt */ }
