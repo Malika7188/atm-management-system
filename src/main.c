@@ -29,4 +29,14 @@ int main() {
                         case 7: transfer_account(uid, &acc_n, &accs, users, ucount); break;
                         case 8: goto logout;
                         default: printf("Invalid.\n");
-                  
+                    }
+                }
+                logout: ;
+            }
+        }
+        else break;
+    }
+
+    free(users); free(accs);
+    return 0;
+}
