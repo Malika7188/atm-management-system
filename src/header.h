@@ -11,3 +11,6 @@ typedef struct {
     char password[50];
 } User;
 
+typedef struct {
+    int id;
+   
