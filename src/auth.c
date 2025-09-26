@@ -10,3 +10,6 @@ User* register_user(User *users, int *n);
 int login_user(User *users, int n);
 
 
+
+User *register_user(User *users, int *n) {
+   
