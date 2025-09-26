@@ -3,3 +3,4 @@
 
 #define USERS_FILE "../data/users.txt"
 #define RECORDS_FILE "../data/records.txt"
+#define MAX_LINE 256
