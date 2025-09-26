@@ -14,4 +14,6 @@ int main() {
         if (c == 1) { users = register_user(users, &ucount); }
         else if (c == 2) {
             int uid = login_user(users, ucount);
-          
+            if (uid >= 0) {
+                printf("Logged in as %s\n", users[uid].name);
+              
