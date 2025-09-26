@@ -2,3 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 #include "header.h"
+
+Account *load_accounts(int *n) { /* read records.txt */ }
+void save_accounts(Account *a, int n) { /* write records.txt */ }
