@@ -16,4 +16,7 @@ int main() {
             int uid = login_user(users, ucount);
             if (uid >= 0) {
                 printf("Logged in as %s\n", users[uid].name);
-              
+                while (1) {
+                    printf("\n-- Menu --\n1) List accounts\n2) Create\n3) View\n4) Update\n5) Transact\n6) Delete\n7) Transfer\n8) Logout\nChoice: ");
+                    scanf("%d", &c);
+                   
