@@ -29,4 +29,5 @@ User *register_user(User *users, int *n) {
 }
 
 int login_user(User *users, int n) {
-   
+    char name[50], pass[50];
+    
