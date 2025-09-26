@@ -11,4 +11,5 @@ int main() {
     while (1) {
         printf("\n1) Register\n2) Login\n3) Exit\nChoice: ");
         int c; scanf("%d", &c);
+        if (c == 1) { users = register_user(users, &ucount); }
        
